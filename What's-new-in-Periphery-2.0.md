@@ -1,5 +1,3 @@
-# What's new in Periphery 2.0
-
 > Periphery is a tool to identify unused code in Swift projects.
 
 Periphery 2.0 is a major update that fundamentally changes the method by which your source code is indexed. Previously Periphery used SourceKit's indexing feature. It got the job done, but was lacking in a few areas. First of all, using SourceKit is a pain - in order to index a file, you also need to provide all of the compiler flags necessary to parse and type-check the file. Obtaining these compiler flags was the tricky part - Periphery would have to perform a full clean build of your project, and then parse the xcodebuild log to extract the arguments. I think it's fair to say that was a giant hack.
