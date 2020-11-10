@@ -6,7 +6,7 @@ So not only would Periphery perform a full clean build of your project on every 
 
 Thankfully Apple has been working on a replacement - the index store a.k.a [Index-While-Building](https://docs.google.com/document/d/1cH2sTpgSnJZCkZtJl1aY-rzy4uGPcrI-6RrUpdATO2Q/edit). As the name suggests, the index is now populated when your project is built, which eliminates the need for a background process to perform the indexing. Periphery can now use this index directly. It comes with some huge benefits too - Periphery still needs to build your project of course, but it no longer needs to perform a clean build each time, and can instead perform incremental builds. It's much faster, and the results are more accurate - we've been able to resolve a large number of inaccuracies in Periphery, many of them due to the switch to the index store.
 
-Many thanks to @kateinoigakukun for doing a lot of this transition work!
+Many thanks to [@kateinoigakukun](https://github.com/kateinoigakukun) for doing a lot of this transition work!
 
 Now let's take a look at the other major improvements.
 
